@@ -1,0 +1,9 @@
+# Unreal Engine ignores
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.*
